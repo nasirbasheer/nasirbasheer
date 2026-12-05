@@ -25,6 +25,6 @@ Network Support Engineer • NOC Engineer • IT Infrastructure • Cloud Operat
 
 ## Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/nasir-basheer-0803033b3)
+[LinkedIn](https://www.linkedin.com/in/nasir-basheer-0b5a38371)
 
 *Learning continuously, documenting practical labs, and building reliable infrastructure skills.*
